@@ -1,0 +1,13 @@
+{
+  "editor.quickSuggestions": {
+    "strings": true
+  },
+  "tailwindCSS.includeLanguages": {
+    "javascript": "javascriptreact",
+    "typescript": "typescriptreact",
+    "html": "html"
+  },
+  "editor.inlineSuggest.enabled": true,
+  "tailwindCSS.experimental.configFile": "./tailwind.config.js",
+  "tailwindCSS.validate": true
+}
